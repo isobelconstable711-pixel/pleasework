@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://bxtw3kgxtesqt"]
+
+[ext_resource type="Texture2D" uid="uid://q0xp8nypausw" path="res://menu.png" id="1_ouk20"]
+[ext_resource type="Script" uid="uid://c2wreywlsbrln" path="res://start.gd" id="2_mae5d"]
+[ext_resource type="Script" uid="uid://dgi8gwcivgbp6" path="res://close.gd" id="3_mae5d"]
+[ext_resource type="Script" uid="uid://d3swec0us6q38" path="res://smolloink.gd" id="4_ytr4m"]
+[ext_resource type="AudioStream" uid="uid://k5hvxtsnfkoc" path="res://freesound_community-yipee-45360.mp3" id="5_l48gv"]
+
+[node name="menu" type="Node2D" unique_id=1131952502]
+
+[node name="bg" type="Sprite2D" parent="." unique_id=1702806967]
+position = Vector2(581, 323)
+scale = Vector2(1.2792914, 1.2591048)
+texture = ExtResource("1_ouk20")
+
+[node name="start" type="Button" parent="." unique_id=756349875]
+offset_left = 413.0
+offset_top = 325.0
+offset_right = 549.0
+offset_bottom = 461.0
+scale = Vector2(2.8399982, 0.71776164)
+flat = true
+script = ExtResource("2_mae5d")
+
+[node name="close" type="Button" parent="." unique_id=2062972596]
+offset_left = 417.00003
+offset_top = 456.0
+offset_right = 545.0
+offset_bottom = 506.0
+scale = Vector2(3.0000005, 2.12)
+flat = true
+script = ExtResource("3_mae5d")
+
+[node name="smolloink" type="Button" parent="." unique_id=1572317293]
+offset_left = 279.0
+offset_top = 81.0
+offset_right = 424.0
+offset_bottom = 335.0
+scale = Vector2(1.2799994, 0.51999974)
+flat = true
+script = ExtResource("4_ytr4m")
+
+[node name="yippee" type="AudioStreamPlayer" parent="smolloink" unique_id=119573763]
+stream = ExtResource("5_l48gv")
+
+[connection signal="pressed" from="start" to="start" method="_on_pressed"]
+[connection signal="pressed" from="close" to="close" method="_on_pressed"]
+[connection signal="pressed" from="smolloink" to="smolloink" method="_on_pressed"]

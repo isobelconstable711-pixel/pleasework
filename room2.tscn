@@ -1,0 +1,137 @@
+[gd_scene format=3 uid="uid://bkqbpt03pgs3g"]
+
+[ext_resource type="Texture2D" uid="uid://bmknmcv31y6tn" path="res://Screenshot 2026-12-10 230705.png" id="2_08gkj"]
+[ext_resource type="Texture2D" uid="uid://bs3v02klenvp8" path="res://arrow.png" id="2_j7v4n"]
+[ext_resource type="Script" uid="uid://don0705bdmo0n" path="res://room_1.gd" id="3_kgaip"]
+[ext_resource type="Texture2D" uid="uid://u73rm0imqmij" path="res://leaver.png" id="4_beyeo"]
+[ext_resource type="Script" uid="uid://bflyqenjce7fr" path="res://food.gd" id="5_kgaip"]
+[ext_resource type="Texture2D" uid="uid://bvd2oh41or6rv" path="res://Screenshot 2026-12-12 210245.png" id="6_ie535"]
+[ext_resource type="Script" uid="uid://ijapu03shy57" path="res://menu.gd" id="7_nq0ms"]
+[ext_resource type="Texture2D" uid="uid://cjit6xyd3uo3x" path="res://Screenshot 2026-09-29 175550 (1).png" id="8_joxwf"]
+[ext_resource type="Script" uid="uid://cu52i81hlcv7l" path="res://curt.gd" id="9_beyeo"]
+[ext_resource type="Texture2D" uid="uid://dci38bdwhd11v" path="res://Screenshot 2026-09-29 175027 (1).png" id="10_1id8r"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_beyeo"]
+size = Vector2(23.74973, 18.951378)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1id8r"]
+
+[node name="Node2D" type="Node2D" unique_id=903650442]
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=518589725]
+position = Vector2(574, 323)
+texture = ExtResource("2_08gkj")
+
+[node name="chairbum" type="ColorRect" parent="Sprite2D2" unique_id=706371184]
+offset_left = 262.00006
+offset_top = 130.0
+offset_right = 302.00006
+offset_bottom = 170.0
+scale = Vector2(6.1707144, 3.014743)
+color = Color(0.7058824, 0.4745098, 0.64705884, 1)
+
+[node name="room1" type="Button" parent="." unique_id=1767084018]
+top_level = true
+offset_left = 170.0
+offset_top = 382.99997
+offset_right = 413.0
+offset_bottom = 621.0
+rotation = 3.1415927
+scale = Vector2(0.6803565, 0.69186425)
+icon = ExtResource("2_j7v4n")
+flat = true
+script = ExtResource("3_kgaip")
+
+[node name="chairbum2" type="ColorRect" parent="." unique_id=650822435]
+offset_left = 102.0
+offset_top = 452.99997
+offset_right = 142.0
+offset_bottom = 492.99997
+scale = Vector2(6.1707144, 3.014743)
+color = Color(0.7067738, 0.4754585, 0.6472204, 1)
+
+[node name="ColorRect" type="ColorRect" parent="chairbum2" unique_id=1723121415]
+layout_mode = 0
+offset_top = -24.877731
+offset_right = 40.0
+offset_bottom = 15.122269
+scale = Vector2(0.40582424, 0.7884618)
+color = Color(0.8943193, 0.7566472, 0.850933, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="chairbum2" unique_id=2135778021]
+layout_mode = 0
+offset_left = 142.77115
+offset_top = -24.877731
+offset_right = 182.77115
+offset_bottom = 15.122269
+scale = Vector2(0.40582424, 0.7884618)
+color = Color(0.89411765, 0.75686276, 0.8509804, 1)
+
+[node name="food" type="Button" parent="." unique_id=1103219119]
+offset_left = 500.0
+offset_top = 95.0
+offset_right = 645.0
+offset_bottom = 349.0
+icon = ExtResource("4_beyeo")
+flat = true
+script = ExtResource("5_kgaip")
+
+[node name="menu" type="Button" parent="." unique_id=1211386749]
+offset_left = 24.0
+offset_top = 74.0
+offset_right = 409.0
+offset_bottom = 388.0
+scale = Vector2(0.16274008, 0.23397478)
+icon = ExtResource("6_ie535")
+flat = true
+script = ExtResource("7_nq0ms")
+
+[node name="gaff" type="Sprite2D" parent="." unique_id=466225459]
+z_index = 1
+position = Vector2(836, 378)
+scale = Vector2(0.67864746, 0.75851065)
+texture = ExtResource("10_1id8r")
+flip_h = true
+script = ExtResource("9_beyeo")
+SPEED = 65.0
+direction = -1.0
+
+[node name="Timer" type="Timer" parent="gaff" unique_id=522173733]
+wait_time = 8.0
+autostart = true
+
+[node name="Area2D" type="Area2D" parent="gaff" unique_id=2096782361]
+collision_layer = 0
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="gaff/Area2D" unique_id=2114482696]
+position = Vector2(-235.76306, -72.51047)
+rotation = -3.1415925
+scale = Vector2(10.795587, -6.6783433)
+shape = SubResource("RectangleShape2D_beyeo")
+
+[node name="curt" type="Sprite2D" parent="." unique_id=1554996689]
+z_index = 1
+position = Vector2(87, 574)
+scale = Vector2(0.44262296, 0.48095238)
+texture = ExtResource("8_joxwf")
+script = ExtResource("9_beyeo")
+
+[node name="Timer" type="Timer" parent="curt" unique_id=1903593976]
+wait_time = 10.0
+autostart = true
+
+[node name="Area2D" type="Area2D" parent="curt" unique_id=1559014124]
+collision_layer = 0
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="curt/Area2D" unique_id=977319313]
+position = Vector2(-4.5185184, -4.1584167)
+scale = Vector2(15.795097, -8.789525)
+shape = SubResource("RectangleShape2D_1id8r")
+
+[connection signal="pressed" from="room1" to="room1" method="_on_pressed"]
+[connection signal="pressed" from="food" to="food" method="_on_pressed"]
+[connection signal="pressed" from="menu" to="menu" method="_on_pressed"]
+[connection signal="timeout" from="gaff/Timer" to="gaff" method="_on_timer_timeout"]
+[connection signal="timeout" from="curt/Timer" to="curt" method="_on_timer_timeout"]

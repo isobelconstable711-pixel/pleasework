@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bl5rj1a0d61a"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ir8iy"]
+resource_local_to_scene = true
+bg_color = Color(0.7254902, 0.47843137, 0.34117648, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hqns4"]
+resource_local_to_scene = true
+bg_color = Color(1, 0.7882353, 0.05490196, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[node name="ProgressBar" type="ProgressBar" unique_id=683121536]
+custom_minimum_size = Vector2(500, 100)
+theme_override_styles/background = SubResource("StyleBoxFlat_ir8iy")
+theme_override_styles/fill = SubResource("StyleBoxFlat_hqns4")
+value = 50.0
+show_percentage = false

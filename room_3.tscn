@@ -1,0 +1,402 @@
+[gd_scene format=3 uid="uid://bin6r6gtoj61i"]
+
+[ext_resource type="Texture2D" uid="uid://bmknmcv31y6tn" path="res://Screenshot 2026-12-10 230705.png" id="1_shfka"]
+[ext_resource type="Texture2D" uid="uid://bs3v02klenvp8" path="res://arrow.png" id="2_snx3q"]
+[ext_resource type="Script" uid="uid://cwux1sirm5e6d" path="res://main.gd" id="3_snx3q"]
+[ext_resource type="Texture2D" uid="uid://bvd2oh41or6rv" path="res://Screenshot 2026-12-12 210245.png" id="4_tb7r0"]
+[ext_resource type="Script" uid="uid://ijapu03shy57" path="res://menu.gd" id="5_bot3n"]
+[ext_resource type="Texture2D" uid="uid://u73rm0imqmij" path="res://leaver.png" id="6_b45jr"]
+[ext_resource type="Script" uid="uid://lisj7y1ncjn3" path="res://oink_7.gd" id="7_vp30c"]
+[ext_resource type="Script" uid="uid://bmngqfn0tl18v" path="res://oink.gd" id="7_wfta2"]
+[ext_resource type="AudioStream" uid="uid://d4ejplx7dxyc3" path="res://49603404-cheese-grater-325442.mp3" id="8_2xshp"]
+[ext_resource type="AudioStream" uid="uid://cvaahd4i8gvki" path="res://AP.mp3" id="8_kc7qu"]
+[ext_resource type="Texture2D" uid="uid://cjit6xyd3uo3x" path="res://Screenshot 2026-09-29 175550 (1).png" id="9_kc7qu"]
+[ext_resource type="Script" uid="uid://cu52i81hlcv7l" path="res://curt.gd" id="10_83p2d"]
+[ext_resource type="Script" uid="uid://cgtctlfpyrsiq" path="res://oink_6.gd" id="11_8ivjb"]
+[ext_resource type="Texture2D" uid="uid://dci38bdwhd11v" path="res://Screenshot 2026-09-29 175027 (1).png" id="11_83p2d"]
+[ext_resource type="AudioStream" uid="uid://dc0ywibqilxp2" path="res://audiocopper-tape-stop-639704.mp3" id="12_4lne3"]
+[ext_resource type="Script" uid="uid://2m8f2w5fjirs" path="res://oink_5.gd" id="13_xqyxt"]
+[ext_resource type="AudioStream" uid="uid://nufnpjkm8uc2" path="res://oxidvideos-blowtorch-628731.mp3" id="14_rvvbw"]
+[ext_resource type="Script" uid="uid://cih3lu56k5u55" path="res://oink_4.gd" id="15_j208c"]
+[ext_resource type="AudioStream" uid="uid://dfsx1ov7h07l6" path="res://dragon-studio-car-honk-386166.mp3" id="16_rl7fo"]
+[ext_resource type="Script" uid="uid://debsp73dw0udl" path="res://oink_3.gd" id="17_0uqg2"]
+[ext_resource type="AudioStream" uid="uid://def5uopnjntrr" path="res://dragon-studio-cat-meow-401729.mp3" id="18_rpge5"]
+[ext_resource type="Script" uid="uid://b3nxm881l26a0" path="res://oink_2.gd" id="19_mlc82"]
+[ext_resource type="AudioStream" uid="uid://0e1yoyv0u3ly" path="res://tanweraman-car-pass-by-337871.mp3" id="20_0jyr6"]
+[ext_resource type="Script" uid="uid://d3swec0us6q38" path="res://smolloink.gd" id="21_odmq6"]
+[ext_resource type="AudioStream" uid="uid://k5hvxtsnfkoc" path="res://freesound_community-yipee-45360.mp3" id="22_2vm6r"]
+[ext_resource type="Script" uid="uid://slwfrs11m608" path="res://smolloink_2.gd" id="23_37sth"]
+[ext_resource type="AudioStream" uid="uid://b7hnrnvep5bq6" path="res://universfield-wet-squelch-276679.mp3" id="24_8k4iu"]
+[ext_resource type="Script" uid="uid://t2dd0cl3t6i3" path="res://smolloink_3.gd" id="25_lkdkr"]
+[ext_resource type="AudioStream" uid="uid://caus8bcepvmpu" path="res://universfield-water-splash-199583.mp3" id="26_vqtgl"]
+[ext_resource type="Script" uid="uid://bjptvxoikkabm" path="res://smolloink_4.gd" id="27_h0j5i"]
+[ext_resource type="AudioStream" uid="uid://r7tgvvfp4kc3" path="res://dragon-studio-free-dog-bark-419014.mp3" id="28_tmd02"]
+[ext_resource type="Script" uid="uid://12sckti55hpd" path="res://smolloink_5.gd" id="29_5dsnl"]
+[ext_resource type="AudioStream" uid="uid://c8hmf6u2vl5m4" path="res://freesound_community-clapping-90104.mp3" id="30_3esyb"]
+[ext_resource type="Script" uid="uid://bk1q0dx7rxvpr" path="res://smolloink_6.gd" id="31_dgi1x"]
+[ext_resource type="AudioStream" uid="uid://4kxad06m6obd" path="res://freesound_community-harmonica-85665.mp3" id="32_w8gmw"]
+[ext_resource type="Script" uid="uid://dynmdy5j6bulf" path="res://smolloink_7.gd" id="33_xywca"]
+[ext_resource type="AudioStream" uid="uid://c6vmytawpfn7t" path="res://freesound_community-084325_goose-86645.mp3" id="34_ncrxx"]
+[ext_resource type="Script" uid="uid://ej052rw7rkb2" path="res://mediumoink.gd" id="35_sfhh4"]
+[ext_resource type="AudioStream" uid="uid://dixflueeqtygj" path="res://saboteurcomics-superfast-crunch-405118.mp3" id="36_pp7yv"]
+[ext_resource type="Script" uid="uid://clheheig255o0" path="res://mediumoink_3.gd" id="37_2y3ru"]
+[ext_resource type="AudioStream" uid="uid://b72gmykufet12" path="res://freesound_community-burger-king-window-100745.mp3" id="38_s1iyb"]
+[ext_resource type="Script" uid="uid://c3yelsogd4cms" path="res://mediumoink_4.gd" id="39_i0h0c"]
+[ext_resource type="AudioStream" uid="uid://b2tjnppe48tsi" path="res://cloudsystem-get-out-thriller-horror-21s-642017.mp3" id="40_6exc7"]
+[ext_resource type="Script" uid="uid://d3rnisstcs1bs" path="res://mediumoink_5.gd" id="41_tj776"]
+[ext_resource type="AudioStream" uid="uid://dplpwco6j1qtu" path="res://dragon-studio-correct-472358.mp3" id="42_rysjg"]
+[ext_resource type="Script" uid="uid://lgko6ab3h5jf" path="res://mediumoink_6.gd" id="43_pm37q"]
+[ext_resource type="AudioStream" uid="uid://dc4b25icx0585" path="res://logicallism-incorrect-buzzer-374194.mp3" id="44_q7b6n"]
+[ext_resource type="Script" uid="uid://c3wgxal8qaeqs" path="res://mediumoink_7.gd" id="45_85i0j"]
+[ext_resource type="AudioStream" uid="uid://crjjk8u27gayu" path="res://freesound_community-woman-laugh-44487.mp3" id="46_ad3vo"]
+[ext_resource type="Script" uid="uid://bij0qnicc0chk" path="res://mediumoink_2.gd" id="47_lj02r"]
+[ext_resource type="AudioStream" uid="uid://y8b31w0gceqy" path="res://universfield-error-notification-03-125761.mp3" id="48_gnnt1"]
+
+[node name="room3" type="Node2D" unique_id=1869456835]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1691503727]
+position = Vector2(575, 325)
+texture = ExtResource("1_shfka")
+
+[node name="main" type="Button" parent="Sprite2D" unique_id=2021529197]
+offset_left = 414.0
+offset_top = -103.0
+offset_right = 657.0
+offset_bottom = 135.0
+scale = Vector2(0.632, 0.632)
+icon = ExtResource("2_snx3q")
+flat = true
+script = ExtResource("3_snx3q")
+
+[node name="menu" type="Button" parent="." unique_id=1706401495]
+offset_left = 16.000061
+offset_top = 58.999985
+offset_right = 401.00006
+offset_bottom = 373.0
+scale = Vector2(0.16274008, 0.23397478)
+icon = ExtResource("4_tb7r0")
+flat = true
+script = ExtResource("5_bot3n")
+
+[node name="oink" type="Button" parent="." unique_id=1270741401]
+offset_left = 474.0
+offset_top = 235.0
+offset_right = 619.0
+offset_bottom = 489.0
+scale = Vector2(0.72, 0.84000003)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("7_wfta2")
+
+[node name="cheese" type="AudioStreamPlayer" parent="oink" unique_id=1764550526]
+stream = ExtResource("8_2xshp")
+
+[node name="oink7" type="Button" parent="." unique_id=1454149703]
+offset_left = 880.99994
+offset_top = 33.0
+offset_right = 1026.0
+offset_bottom = 287.0
+scale = Vector2(0.72, 0.84000003)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("7_vp30c")
+
+[node name="plop" type="AudioStreamPlayer" parent="oink7" unique_id=379428191]
+stream = ExtResource("8_kc7qu")
+
+[node name="oink6" type="Button" parent="." unique_id=113778289]
+offset_left = 663.0
+offset_top = 92.0
+offset_right = 808.0
+offset_bottom = 346.0
+scale = Vector2(0.72, 0.84000003)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("11_8ivjb")
+
+[node name="tape" type="AudioStreamPlayer" parent="oink6" unique_id=1231972851]
+stream = ExtResource("12_4lne3")
+
+[node name="oink5" type="Button" parent="." unique_id=1620108545]
+offset_left = 32.0
+offset_top = 197.0
+offset_right = 177.0
+offset_bottom = 451.0
+scale = Vector2(0.72, 0.84000003)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("13_xqyxt")
+
+[node name="blow" type="AudioStreamPlayer" parent="oink5" unique_id=661156128]
+stream = ExtResource("14_rvvbw")
+
+[node name="oink4" type="Button" parent="." unique_id=295547841]
+offset_left = 784.0
+offset_top = 257.0
+offset_right = 929.0
+offset_bottom = 511.0
+scale = Vector2(0.72, 0.84000003)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("15_j208c")
+
+[node name="anger" type="AudioStreamPlayer" parent="oink4" unique_id=382503499]
+stream = ExtResource("16_rl7fo")
+
+[node name="oink3" type="Button" parent="." unique_id=1862017198]
+offset_left = 309.0
+offset_top = 222.0
+offset_right = 454.0
+offset_bottom = 476.0
+scale = Vector2(0.72, 0.84000003)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("17_0uqg2")
+
+[node name="meow" type="AudioStreamPlayer" parent="oink3" unique_id=1361083282]
+stream = ExtResource("18_rpge5")
+
+[node name="oink2" type="Button" parent="." unique_id=1912166693]
+offset_left = 181.0
+offset_top = 59.0
+offset_right = 326.0
+offset_bottom = 313.0
+scale = Vector2(0.72, 0.84000003)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("19_mlc82")
+
+[node name="car" type="AudioStreamPlayer" parent="oink2" unique_id=1547750281]
+stream = ExtResource("20_0jyr6")
+
+[node name="smolloink" type="Button" parent="." unique_id=1452877384]
+offset_left = 154.0
+offset_top = 372.0
+offset_right = 299.0
+offset_bottom = 626.0
+scale = Vector2(0.36, 0.39999974)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("21_odmq6")
+
+[node name="yippee" type="AudioStreamPlayer" parent="smolloink" unique_id=1981229452]
+stream = ExtResource("22_2vm6r")
+
+[node name="smolloink2" type="Button" parent="." unique_id=868843410]
+offset_left = 603.0
+offset_top = 305.0
+offset_right = 748.0
+offset_bottom = 559.0
+scale = Vector2(0.36, 0.39999974)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("23_37sth")
+
+[node name="squelch" type="AudioStreamPlayer" parent="smolloink2" unique_id=392802745]
+stream = ExtResource("24_8k4iu")
+
+[node name="smolloink3" type="Button" parent="." unique_id=1500505521]
+offset_left = 999.0
+offset_top = 89.0
+offset_right = 1144.0
+offset_bottom = 343.0
+scale = Vector2(0.36, 0.39999974)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("25_lkdkr")
+
+[node name="splash" type="AudioStreamPlayer" parent="smolloink3" unique_id=2116472332]
+stream = ExtResource("26_vqtgl")
+
+[node name="smolloink4" type="Button" parent="." unique_id=1789126181]
+offset_left = 1044.0
+offset_top = 378.0
+offset_right = 1189.0
+offset_bottom = 632.0
+scale = Vector2(0.36, 0.39999974)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("27_h0j5i")
+
+[node name="woof" type="AudioStreamPlayer" parent="smolloink4" unique_id=657400768]
+stream = ExtResource("28_tmd02")
+
+[node name="smolloink5" type="Button" parent="." unique_id=2065689232]
+offset_left = 519.0
+offset_top = 59.0
+offset_right = 664.0
+offset_bottom = 313.0
+scale = Vector2(0.36, 0.39999974)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("29_5dsnl")
+
+[node name="clap" type="AudioStreamPlayer" parent="smolloink5" unique_id=962418535]
+stream = ExtResource("30_3esyb")
+
+[node name="smolloink6" type="Button" parent="." unique_id=458126919]
+offset_left = 330.0
+offset_top = 85.0
+offset_right = 475.0
+offset_bottom = 339.0
+scale = Vector2(0.36, 0.39999974)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("31_dgi1x")
+
+[node name="harm" type="AudioStreamPlayer" parent="smolloink6" unique_id=387017432]
+stream = ExtResource("32_w8gmw")
+
+[node name="smolloink7" type="Button" parent="." unique_id=73562772]
+offset_left = 418.0
+offset_top = 382.0
+offset_right = 563.0
+offset_bottom = 636.0
+scale = Vector2(0.36, 0.39999974)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("33_xywca")
+
+[node name="goose" type="AudioStreamPlayer" parent="smolloink7" unique_id=243607985]
+stream = ExtResource("34_ncrxx")
+
+[node name="mediumoink" type="Button" parent="." unique_id=1915822339]
+offset_left = 218.0
+offset_top = 285.0
+offset_right = 363.0
+offset_bottom = 539.0
+scale = Vector2(0.48000002, 0.5999997)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("35_sfhh4")
+
+[node name="crunch" type="AudioStreamPlayer" parent="mediumoink" unique_id=796916721]
+stream = ExtResource("36_pp7yv")
+
+[node name="mediumoink3" type="Button" parent="." unique_id=1807979694]
+offset_left = 418.0
+offset_top = 55.0
+offset_right = 563.0
+offset_bottom = 309.0
+scale = Vector2(0.48000002, 0.5999997)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("37_2y3ru")
+
+[node name="borgur" type="AudioStreamPlayer" parent="mediumoink3" unique_id=1240284570]
+stream = ExtResource("38_s1iyb")
+
+[node name="mediumoink4" type="Button" parent="." unique_id=1903657664]
+offset_left = 587.0
+offset_top = 128.0
+offset_right = 732.0
+offset_bottom = 382.0
+scale = Vector2(0.48000002, 0.5999997)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("39_i0h0c")
+
+[node name="big" type="AudioStreamPlayer" parent="mediumoink4" unique_id=1905763011]
+stream = ExtResource("40_6exc7")
+
+[node name="mediumoink5" type="Button" parent="." unique_id=1277355070]
+offset_left = 792.0
+offset_top = 62.0
+offset_right = 937.0
+offset_bottom = 316.0
+scale = Vector2(0.48000002, 0.5999997)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("41_tj776")
+
+[node name="correct" type="AudioStreamPlayer" parent="mediumoink5" unique_id=1988304523]
+stream = ExtResource("42_rysjg")
+
+[node name="mediumoink6" type="Button" parent="." unique_id=590606128]
+offset_left = 1070.0
+offset_top = 58.0
+offset_right = 1215.0
+offset_bottom = 312.0
+scale = Vector2(0.48000002, 0.5999997)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("43_pm37q")
+
+[node name="incorrect" type="AudioStreamPlayer" parent="mediumoink6" unique_id=1243324311]
+stream = ExtResource("44_q7b6n")
+
+[node name="mediumoink7" type="Button" parent="." unique_id=1384444555]
+offset_left = 686.0
+offset_top = 324.0
+offset_right = 831.0
+offset_bottom = 578.0
+scale = Vector2(0.48000002, 0.5999997)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("45_85i0j")
+
+[node name="laugh" type="AudioStreamPlayer" parent="mediumoink7" unique_id=221221927]
+stream = ExtResource("46_ad3vo")
+
+[node name="mediumoink2" type="Button" parent="." unique_id=211773737]
+offset_left = 901.9999
+offset_top = 351.0
+offset_right = 1046.9999
+offset_bottom = 605.0
+rotation = -0.2828974
+scale = Vector2(0.48000002, 0.5999997)
+icon = ExtResource("6_b45jr")
+flat = true
+script = ExtResource("47_lj02r")
+
+[node name="error" type="AudioStreamPlayer" parent="mediumoink2" unique_id=1247502483]
+stream = ExtResource("48_gnnt1")
+
+[node name="curt" type="Sprite2D" parent="." unique_id=1550322059]
+position = Vector2(85.00006, 564.99994)
+scale = Vector2(0.44262293, 0.48095238)
+texture = ExtResource("9_kc7qu")
+script = ExtResource("10_83p2d")
+
+[node name="Timer" type="Timer" parent="curt" unique_id=1036681638]
+wait_time = 10.0
+autostart = true
+
+[node name="gaff" type="Sprite2D" parent="." unique_id=797959600]
+position = Vector2(922, 380)
+scale = Vector2(0.58038735, 0.7648051)
+texture = ExtResource("11_83p2d")
+flip_h = true
+script = ExtResource("10_83p2d")
+SPEED = 65.0
+direction = -1.0
+
+[node name="Timer" type="Timer" parent="gaff" unique_id=1553517504]
+wait_time = 8.0
+autostart = true
+
+[connection signal="pressed" from="Sprite2D/main" to="Sprite2D/main" method="_on_pressed"]
+[connection signal="pressed" from="menu" to="menu" method="_on_pressed"]
+[connection signal="pressed" from="oink" to="oink" method="_on_pressed"]
+[connection signal="pressed" from="oink7" to="oink7" method="_on_pressed"]
+[connection signal="pressed" from="oink6" to="oink6" method="_on_pressed"]
+[connection signal="pressed" from="oink5" to="oink5" method="_on_pressed"]
+[connection signal="pressed" from="oink4" to="oink4" method="_on_pressed"]
+[connection signal="pressed" from="oink3" to="oink3" method="_on_pressed"]
+[connection signal="pressed" from="oink2" to="oink2" method="_on_pressed"]
+[connection signal="pressed" from="smolloink" to="smolloink" method="_on_pressed"]
+[connection signal="pressed" from="smolloink2" to="smolloink2" method="_on_pressed"]
+[connection signal="pressed" from="smolloink3" to="smolloink3" method="_on_pressed"]
+[connection signal="pressed" from="smolloink4" to="smolloink4" method="_on_pressed"]
+[connection signal="pressed" from="smolloink5" to="smolloink5" method="_on_pressed"]
+[connection signal="pressed" from="smolloink6" to="smolloink6" method="_on_pressed"]
+[connection signal="pressed" from="smolloink7" to="smolloink7" method="_on_pressed"]
+[connection signal="pressed" from="mediumoink" to="mediumoink" method="_on_pressed"]
+[connection signal="pressed" from="mediumoink3" to="mediumoink3" method="_on_pressed"]
+[connection signal="pressed" from="mediumoink4" to="mediumoink4" method="_on_pressed"]
+[connection signal="pressed" from="mediumoink5" to="mediumoink5" method="_on_pressed"]
+[connection signal="pressed" from="mediumoink6" to="mediumoink6" method="_on_pressed"]
+[connection signal="pressed" from="mediumoink7" to="mediumoink7" method="_on_pressed"]
+[connection signal="pressed" from="mediumoink2" to="mediumoink2" method="_on_pressed"]
+[connection signal="timeout" from="curt/Timer" to="curt" method="_on_timer_timeout"]
+[connection signal="timeout" from="gaff/Timer" to="gaff" method="_on_timer_timeout"]

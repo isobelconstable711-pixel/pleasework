@@ -1,0 +1,125 @@
+[gd_scene format=3 uid="uid://ex2ckg3rohgg"]
+
+[ext_resource type="Texture2D" uid="uid://f0sl6qy0lngj" path="res://room1.png" id="1_0hol4"]
+[ext_resource type="Texture2D" uid="uid://cjit6xyd3uo3x" path="res://Screenshot 2026-09-29 175550 (1).png" id="2_q6r6c"]
+[ext_resource type="Script" uid="uid://cu52i81hlcv7l" path="res://curt.gd" id="3_kdubu"]
+[ext_resource type="Texture2D" uid="uid://dci38bdwhd11v" path="res://Screenshot 2026-09-29 175027 (1).png" id="4_d21ai"]
+[ext_resource type="Script" uid="uid://bu14kwteqi7kh" path="res://area_2d.gd" id="4_ir8iy"]
+[ext_resource type="Script" uid="uid://cy4yisuv4egyd" path="res://button.gd" id="5_q6r6c"]
+[ext_resource type="Script" uid="uid://d4bun2tknk7wo" path="res://room_2.gd" id="6_d21ai"]
+[ext_resource type="Texture2D" uid="uid://bs3v02klenvp8" path="res://arrow.png" id="6_kdubu"]
+[ext_resource type="Texture2D" uid="uid://bvd2oh41or6rv" path="res://Screenshot 2026-12-12 210245.png" id="9_ir8iy"]
+[ext_resource type="Script" uid="uid://ijapu03shy57" path="res://menu.gd" id="10_hqns4"]
+
+[sub_resource type="GDScript" id="GDScript_rj586"]
+script/source = "extends Node2D
+
+
+func _on_button_pressed() -> void:
+	get_tree().change_scene_to_file(\"res://room2.tscn\") 
+	
+
+func _on_room_2_pressed() -> void:
+	pass # Replace with function body.
+
+
+func _on_room_3_pressed() -> void:
+	pass # Replace with function body.
+"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nq6hd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1jpia"]
+size = Vector2(23.74973, 18.951378)
+
+[node name="room1" type="Node2D" unique_id=1770607626]
+script = SubResource("GDScript_rj586")
+
+[node name="Node" type="Node" parent="." unique_id=1307595751]
+
+[node name="BG" type="Sprite2D" parent="." unique_id=1336061848]
+position = Vector2(578, 326)
+texture = ExtResource("1_0hol4")
+
+[node name="curt" type="Sprite2D" parent="." unique_id=218601553]
+position = Vector2(82, 575)
+scale = Vector2(0.44262296, 0.48095238)
+texture = ExtResource("2_q6r6c")
+script = ExtResource("3_kdubu")
+
+[node name="Timer" type="Timer" parent="curt" unique_id=1750053850]
+wait_time = 10.0
+autostart = true
+
+[node name="Area2D" type="Area2D" parent="curt" unique_id=300185220]
+collision_layer = 0
+collision_mask = 3
+script = ExtResource("4_ir8iy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="curt/Area2D" unique_id=554227134]
+position = Vector2(-4.5185184, -4.1584167)
+scale = Vector2(15.795097, -8.789525)
+shape = SubResource("RectangleShape2D_nq6hd")
+
+[node name="gaff" type="Sprite2D" parent="." unique_id=1062377632]
+position = Vector2(873, 364.99997)
+scale = Vector2(0.67864746, 0.75851065)
+texture = ExtResource("4_d21ai")
+flip_h = true
+script = ExtResource("3_kdubu")
+SPEED = 65.0
+direction = -1.0
+
+[node name="Timer" type="Timer" parent="gaff" unique_id=1036906178]
+wait_time = 8.0
+autostart = true
+
+[node name="Area2D" type="Area2D" parent="gaff" unique_id=1615514891]
+collision_layer = 0
+collision_mask = 3
+script = ExtResource("4_ir8iy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="gaff/Area2D" unique_id=972052560]
+position = Vector2(-235.76306, -72.51047)
+rotation = -3.1415925
+scale = Vector2(10.795587, -6.6783433)
+shape = SubResource("RectangleShape2D_1jpia")
+
+[node name="room2" type="Button" parent="." unique_id=1603095203]
+offset_left = 996.0
+offset_top = 208.00002
+offset_right = 1239.0
+offset_bottom = 446.0
+scale = Vector2(0.6322618, 0.6150595)
+mouse_force_pass_scroll_events = false
+icon = ExtResource("6_kdubu")
+flat = true
+script = ExtResource("6_d21ai")
+
+[node name="Button" type="Button" parent="." unique_id=945194125]
+offset_left = 162.99998
+offset_top = 354.0
+offset_right = 406.0
+offset_bottom = 592.0
+rotation = -3.1415927
+scale = Vector2(0.632, 0.632)
+icon = ExtResource("6_kdubu")
+flat = true
+script = ExtResource("5_q6r6c")
+
+[node name="menu" type="Button" parent="." unique_id=250361194]
+offset_left = 24.0
+offset_top = 63.999996
+offset_right = 409.0
+offset_bottom = 378.0
+scale = Vector2(0.16274008, 0.23397478)
+icon = ExtResource("9_ir8iy")
+flat = true
+script = ExtResource("10_hqns4")
+
+[connection signal="timeout" from="curt/Timer" to="curt" method="_on_timer_timeout"]
+[connection signal="body_entered" from="curt/Area2D" to="curt/Area2D" method="_on_body_entered"]
+[connection signal="timeout" from="gaff/Timer" to="gaff" method="_on_timer_timeout"]
+[connection signal="pressed" from="room2" to="room2" method="_on_pressed"]
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
+[connection signal="pressed" from="menu" to="menu" method="_on_pressed"]

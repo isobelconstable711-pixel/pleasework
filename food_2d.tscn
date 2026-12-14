@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://cgrdns6dvhuyl"]
+
+[ext_resource type="Texture2D" uid="uid://bggi681c6t4hu" path="res://hunger.png" id="1_ppeip"]
+[ext_resource type="Script" uid="uid://bu14kwteqi7kh" path="res://area_2d.gd" id="3_vt6a3"]
+[ext_resource type="Script" uid="uid://udvvsf4a1ae8" path="res://test.gd" id="5_nj1uy"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_nq6hd"]
+radius = 10.364502
+height = 39.904083
+
+[node name="food2D" type="Node2D" unique_id=338819651]
+
+[node name="test" type="Button" parent="." unique_id=2129328211]
+offset_left = 314.0
+offset_right = 541.0
+offset_bottom = 260.0
+icon = ExtResource("1_ppeip")
+flat = true
+script = ExtResource("5_nj1uy")
+
+[node name="Area2D" type="Area2D" parent="test" unique_id=1703330484]
+z_index = 1
+collision_layer = 3
+priority = 1
+script = ExtResource("3_vt6a3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="test/Area2D" unique_id=1001272951]
+position = Vector2(159, 105.00001)
+rotation = -1.3089969
+scale = Vector2(2.3206673, 6.6672544)
+shape = SubResource("CapsuleShape2D_nq6hd")
+
+[connection signal="pressed" from="test" to="test" method="_on_pressed"]
+[connection signal="body_entered" from="test/Area2D" to="test/Area2D" method="_on_body_entered"]
